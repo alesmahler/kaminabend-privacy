@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datenschutzerklärung – Kaminabend</title>
+  <style>
+    :root {
+      --bg: #1C1400;
+      --card: #2A1E08;
+      --amber: #E8923A;
+      --text: #F5EDD8;
+      --muted: #A89070;
+      --border: rgba(232,146,58,0.25);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      text-align: center;
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+    header .flame { font-size: 48px; display: block; margin-bottom: 12px; }
+    header h1 { font-size: 28px; font-weight: 700; color: var(--amber); }
+    header p { color: var(--muted); font-size: 14px; margin-top: 6px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    .lang-switch {
+      display: flex; gap: 10px; justify-content: center;
+      margin-bottom: 40px;
+    }
+    .lang-switch button {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 20px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .lang-switch button.active {
+      background: var(--amber);
+      color: var(--bg);
+      border-color: var(--amber);
+      font-weight: 600;
+    }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 12px; color: var(--text); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 12px;
+    }
+    .card strong { color: var(--amber); }
+    a { color: var(--amber); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: rgba(232,146,58,0.15);
+      border: 1px solid var(--border);
+      color: var(--amber);
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+    .de, .en { display: none; }
+    .de.visible, .en.visible { display: block; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="flame">🔥</span>
+    <h1>Kaminabend</h1>
+    <p>Privacy Policy / Datenschutzerklärung</p>
+  </header>
+
+  <div class="lang-switch">
+    <button class="active" onclick="setLang('de')">Deutsch</button>
+    <button onclick="setLang('en')">English</button>
+  </div>
+
+  <!-- ═══════════════════════ DEUTSCH ═══════════════════════ -->
+  <div class="de visible" id="de">
+
+    <div class="badge">Zuletzt aktualisiert: Mai 2026</div>
+
+    <section>
+      <h2>1. Verantwortlicher</h2>
+      <div class="card">
+        <strong>Aleš Mahler</strong><br>
+        Einzelunternehmer<br>
+        E-Mail: <a href="mailto:ales.mahler@googlemail.com">ales.mahler@googlemail.com</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Welche Daten wir erheben</h2>
+      <p>
+        Die App <strong>Kaminabend</strong> legt großen Wert auf deinen Datenschutz.
+        Wir erheben <strong>keine personenbezogenen Daten</strong> und benötigen
+        keine Kontoregistrierung.
+      </p>
+      <div class="card">
+        <strong>Lokal auf deinem Gerät gespeichert:</strong><br>
+        Spielfortschritt (gespielte Runden, Punkte, Spielerprofil-Namen,
+        gespeicherte Geschichten, Themen-Einstellungen) werden ausschließlich
+        lokal auf deinem Gerät mit <em>SharedPreferences</em> gespeichert.
+        Diese Daten verlassen dein Gerät nicht.
+      </div>
+      <div class="card">
+        <strong>Nicht erhoben:</strong><br>
+        Standort · E-Mail-Adressen · Kamerabilder · Mikrofon-Aufnahmen ·
+        Kontakte · Gerätekennungen (IMEI, Advertising ID) · Nutzungsstatistiken
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Internetverbindung</h2>
+      <p>
+        Die App benötigt grundsätzlich <strong>keine Internetverbindung</strong>.
+        Alle Spiele und Inhalte funktionieren vollständig offline.
+        Für In-App-Käufe (Premium-Upgrade) wird eine Verbindung zu den
+        Google Play-Diensten hergestellt; dabei gelten die
+        <a href="https://policies.google.com/privacy" target="_blank">Datenschutzbestimmungen von Google</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. In-App-Käufe</h2>
+      <p>
+        Optionale Premium-Inhalte können über den Google Play Store erworben werden.
+        Die Zahlungsabwicklung erfolgt ausschließlich über Google. Wir erhalten dabei
+        keinen Zugriff auf Zahlungsdaten (Kreditkartennummern, Kontoverbindungen etc.).
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Kinder (COPPA / DSGVO-K)</h2>
+      <p>
+        Kaminabend richtet sich an Familien. Die App richtet sich ausdrücklich auch
+        an Kinder unter 16 Jahren und wurde speziell so entwickelt, dass keinerlei
+        personenbezogene Daten von Kindern gesammelt werden. Es gibt keine sozialen
+        Funktionen, keine Chats und keine Verbindungen zu sozialen Netzwerken.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Deine Rechte (DSGVO)</h2>
+      <p>
+        Da wir keine personenbezogenen Daten erheben und verarbeiten, entfallen
+        die meisten Auskunftsrechte gegenüber uns. Deine lokal gespeicherten Spieldaten
+        kannst du jederzeit über <strong>Einstellungen → Daten zurücksetzen</strong>
+        innerhalb der App löschen oder durch Deinstallation der App entfernen.
+      </p>
+      <p>
+        Bei Fragen erreichst du uns unter:
+        <a href="mailto:ales.mahler@googlemail.com">ales.mahler@googlemail.com</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>7. KI-unterstützte Inhalte</h2>
+      <p>
+        Teile der Quiz-Inhalte in Kaminabend — darunter Fragen, Antwortoptionen und
+        Hinweistexte — wurden mit Unterstützung von KI-Werkzeugen erstellt.
+        Alle Inhalte wurden anschließend von uns <strong>redaktionell geprüft,
+        korrigiert und freigegeben</strong>.
+      </p>
+      <div class="card">
+        <strong>Was die App selbst tut:</strong><br>
+        Die App führt zur Laufzeit <strong>keine KI-Analyse</strong> der Nutzerinnen
+        und Nutzer durch. Es findet kein KI-Inferenz auf dem Gerät oder auf unseren
+        Servern statt. Die Inhalte sind statisch gespeichert und werden nicht
+        dynamisch generiert.
+      </div>
+      <p>
+        Diese Angabe erfolgt im Sinne der Transparenz gemäß Art. 50 EU KI-Gesetz
+        (EU AI Act), der ab August 2026 für KI-generierte Informationsinhalte gilt.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Änderungen dieser Erklärung</h2>
+      <p>
+        Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf anzupassen.
+        Die jeweils aktuelle Version ist stets unter dieser URL abrufbar.
+        Das Datum der letzten Aktualisierung wird oben angezeigt.
+      </p>
+    </section>
+
+  </div>
+
+  <!-- ═══════════════════════ ENGLISH ═══════════════════════ -->
+  <div class="en" id="en">
+
+    <div class="badge">Last updated: May 2026</div>
+
+    <section>
+      <h2>1. Data Controller</h2>
+      <div class="card">
+        <strong>Aleš Mahler</strong><br>
+        Sole Trader (Einzelunternehmer)<br>
+        Email: <a href="mailto:ales.mahler@googlemail.com">ales.mahler@googlemail.com</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. What Data We Collect</h2>
+      <p>
+        <strong>Kaminabend</strong> is designed with your privacy in mind.
+        We collect <strong>no personal data</strong> and require no account registration.
+      </p>
+      <div class="card">
+        <strong>Stored locally on your device:</strong><br>
+        Game progress (rounds played, scores, player profile names, saved stories,
+        theme settings) is stored exclusively on your device using
+        <em>SharedPreferences</em>. This data never leaves your device.
+      </div>
+      <div class="card">
+        <strong>Not collected:</strong><br>
+        Location · Email addresses · Camera images · Microphone recordings ·
+        Contacts · Device identifiers (IMEI, Advertising ID) · Usage analytics
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Internet Connection</h2>
+      <p>
+        The app does <strong>not require an internet connection</strong>.
+        All games and content work completely offline.
+        For in-app purchases (Premium upgrade), a connection to Google Play Services
+        is established; Google's
+        <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>
+        applies to that transaction.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. In-App Purchases</h2>
+      <p>
+        Optional premium content may be purchased through the Google Play Store.
+        All payment processing is handled exclusively by Google.
+        We never receive access to payment details (credit card numbers, bank accounts, etc.).
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Children (COPPA / GDPR-K)</h2>
+      <p>
+        Kaminabend is a family app designed for audiences that include children under 16.
+        The app has been specifically developed to collect no personal data from children.
+        There are no social features, no in-app chat, and no social network integrations.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Your Rights (GDPR)</h2>
+      <p>
+        Since we collect and process no personal data, most GDPR data subject rights
+        are not applicable to us. Your locally stored game data can be deleted at any
+        time via <strong>Settings → Reset Data</strong> within the app, or by
+        uninstalling the app.
+      </p>
+      <p>
+        For questions, contact us at:
+        <a href="mailto:ales.mahler@googlemail.com">ales.mahler@googlemail.com</a>
+      </p>
+    </section>
+
+    <section>
+      <h2>7. AI-Assisted Content</h2>
+      <p>
+        Parts of the quiz content in Kaminabend — including questions, answer options,
+        and hint texts — were created with the assistance of AI tools.
+        All content was subsequently <strong>reviewed, corrected, and approved
+        by us editorially</strong>.
+      </p>
+      <div class="card">
+        <strong>What the app itself does:</strong><br>
+        The app does <strong>not perform any AI-based analysis</strong> of users at
+        runtime. No AI inference takes place on the device or on our servers.
+        Content is stored statically and is not dynamically generated.
+      </div>
+      <p>
+        This disclosure is made in the interest of transparency in accordance with
+        Art. 50 of the EU AI Act, which applies from August 2026 to AI-generated
+        informational content.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We reserve the right to update this privacy policy as needed.
+        The current version will always be available at this URL.
+        The date of the last update is shown at the top.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    🔥 Kaminabend — Aleš Mahler · <a href="mailto:ales.mahler@googlemail.com">ales.mahler@googlemail.com</a>
+  </footer>
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.de, .en').forEach(el => el.classList.remove('visible'));
+    document.getElementById(lang).classList.add('visible');
+    document.querySelectorAll('.lang-switch button').forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
